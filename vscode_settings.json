@@ -1,0 +1,100 @@
+{
+    "terminal.integrated.profiles.windows": {
+        "PowerShell": {
+            "path": "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe"
+        },
+        "Command Prompt": {
+            "path": "C:\\WINDOWS\\System32\\cmd.exe",
+            "args": [],
+            "icon": "terminal-cmd"
+        },
+        "Git Bash": {
+            "source": "Git Bash",
+            "icon": "terminal-git-bash",
+            "path": "C:\\Program Files\\Git\\bin\\bash.exe",
+            "args": [
+                "--login",
+                "-i"
+            ]
+        }
+    },
+    "terminal.integrated.defaultProfile.windows": "PowerShell",
+    "workbench.editorAssociations": {
+        "*.copilotmd": "vscode.markdown.preview.editor",
+        "*.md": "vscode.markdown.preview.editor"
+    },
+    "editor.minimap.enabled": false,
+    "redhat.telemetry.enabled": true,
+    "editor.stickyScroll.enabled": false,
+    "markdown.preview.fontSize": 14,
+    "editor.tokenColorCustomizations": {
+        "textMateRules": [
+            {
+                "scope": [
+                    "keyword",
+                    "storage"
+                ],
+                "settings": {
+                    "foreground": "#A020F0",
+                    "fontStyle": "bold"
+                }
+            },
+            {
+                "scope": [
+                    "entity.name.function"
+                ],
+                "settings": {
+                    "foreground": "#C00000"
+                }
+            },
+            {
+                "scope": [
+                    "string"
+                ],
+                "settings": {
+                    "foreground": "#008000",
+                }
+            },
+            {
+                "scope": [
+                    "constant.numeric",
+                    "constant.language"
+                ],
+                "settings": {
+                    "foreground": "#E04400"
+                }
+            },
+            {
+                "scope": [
+                    "entity.name.type",
+                    "entity.name.class"
+                ],
+                "settings": {
+                    "foreground": "#7030A0",
+                    "fontStyle": "bold"
+                }
+            },
+            {
+                "scope": [
+                    "variable"
+                ],
+                "settings": {
+                    "foreground": "#0070C1"
+                }
+            }
+        ]
+    },
+    "editor.fontFamily": "Cascadia Code, Consolas, monospace",
+    "editor.fontSize": 15,
+    "editor.fontWeight": "400",
+    "editor.fontLigatures": true,
+    "workbench.settings.applyToAllProfiles": [],
+    "github.copilot.enable": {
+        "*": false,
+        "plaintext": false,
+        "markdown": false,
+        "scminput": false
+    },
+    "workbench.colorTheme": "Light Modern",
+    "json.schemas": []
+}
